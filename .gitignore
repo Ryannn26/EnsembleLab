@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Données générées par l'application
+workspace_data/experiments/
+workspace_data/models/
+workspace_data/settings.json
+
+# Système
+.DS_Store
+Thumbs.db
